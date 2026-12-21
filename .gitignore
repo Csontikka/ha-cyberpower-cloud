@@ -58,3 +58,7 @@ screenshots_targeted/
 /mikrotik_icon.png
 /syncthing_icon.png
 /generate_translations.py
+# Postalada (/mm) - levelek
+posta/
+# Lakat-belepes
+.secrets/
